@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-16T00:00:05 GMT+03:00" name="Kiwi Platform Test Suite" finished-at="2026-01-16T00:00:23 GMT+03:00" duration-ms="18746">
+    <groups>
+    </groups>
+    <test started-at="2026-01-16T00:00:05 GMT+03:00" name="Registration and Login Flow" finished-at="2026-01-16T00:00:23 GMT+03:00" duration-ms="18746">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@8f4ea7c]" started-at="2026-01-16T00:00:13 GMT+03:00" name="setUp" finished-at="2026-01-16T00:00:14 GMT+03:00" duration-ms="1052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidLogin()[pri:0, instance:tests.LoginTest@8f4ea7c]" started-at="2026-01-16T00:00:14 GMT+03:00" name="testInvalidLogin" description="Scenario: Login with Invalid Credentials" finished-at="2026-01-16T00:00:15 GMT+03:00" duration-ms="1489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@8f4ea7c]" started-at="2026-01-16T00:00:15 GMT+03:00" name="tearDown" finished-at="2026-01-16T00:00:15 GMT+03:00" duration-ms="197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@8f4ea7c]" started-at="2026-01-16T00:00:15 GMT+03:00" name="setUp" finished-at="2026-01-16T00:00:16 GMT+03:00" duration-ms="1122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSuccessfulLogin()[pri:0, instance:tests.LoginTest@8f4ea7c]" started-at="2026-01-16T00:00:16 GMT+03:00" name="testSuccessfulLogin" description="Scenario 2: Successful Login with OTP" finished-at="2026-01-16T00:00:23 GMT+03:00" duration-ms="6540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@8f4ea7c]" started-at="2026-01-16T00:00:23 GMT+03:00" name="tearDown" finished-at="2026-01-16T00:00:23 GMT+03:00" duration-ms="279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.RegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RegistrationTest@795cd85e]" started-at="2026-01-16T00:00:05 GMT+03:00" name="setUp" finished-at="2026-01-16T00:00:07 GMT+03:00" duration-ms="2378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSuccessfulRegistration()[pri:0, instance:tests.RegistrationTest@795cd85e]" started-at="2026-01-16T00:00:07 GMT+03:00" name="testSuccessfulRegistration" description="Scenario 1: Full Registration Flow with OTP" finished-at="2026-01-16T00:00:12 GMT+03:00" duration-ms="5286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationTest@795cd85e]" started-at="2026-01-16T00:00:12 GMT+03:00" name="tearDown" finished-at="2026-01-16T00:00:13 GMT+03:00" duration-ms="331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RegistrationTest -->
+    </test> <!-- Registration and Login Flow -->
+  </suite> <!-- Kiwi Platform Test Suite -->
+</testng-results>
